@@ -1,5 +1,8 @@
 # 竞品主图与 A+ 归档
 
+**[V · Verp Skills](https://github.com/Verp-1222/v-amazon-aplus-image-downloader)**  
+作者 Verp · *Turn Experience into Intelligence.*
+
 [中文](README.md) · [English](README.en.md)
 
 竞品主图与 A+ 归档 — 按输入顺序校验 ASIN 并标记重复项；在获准页面分开记录主图和 A+ 模块，保留来源和顺序；按清单下载、核验失败项并生成图库、索引表和设计拆解

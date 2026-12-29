@@ -1,5 +1,8 @@
 # Amazon A+ and gallery archiver
 
+**[V · Verp Skills](https://github.com/Verp-1222/v-amazon-aplus-image-downloader)**  
+Created by Verp · *Turn Experience into Intelligence.*
+
 [中文](README.md) · [English](README.en.md)
 
 Amazon A+ and gallery archiver — Validate ASINs in input order and flag duplicates; record authorized gallery and A+ URLs separately by module and position; package the manifest, reconcile failed downloads and deliver indexed galleries, analysis sheets and a design teardown
