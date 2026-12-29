@@ -1,0 +1,4 @@
+interface:
+  display_name: "竞品主图与 A+ 归档"
+  short_description: "按输入顺序校验 ASIN 并标记重复项"
+  default_prompt: "Use $amazon-aplus-image-downloader-zh — 用以下模拟信息演示相关环节，不联网。A 有 6 张主图和 4 张 A+，B 只有 5 张主图"

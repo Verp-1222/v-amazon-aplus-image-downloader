@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon A+ and gallery archiver"
+  short_description: "Validate ASINs in input order and flag duplicates"
+  default_prompt: "Use $amazon-aplus-image-downloader-en — Demonstrate the relevant step offline with this fictional input. A has six gallery and four A+ images. B has five gallery images only"
